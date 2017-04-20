@@ -1,1 +1,4 @@
-Test
+# Gentzen
+
+* [Home](/)
+* [Syntax](/Syntax)
