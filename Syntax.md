@@ -49,7 +49,7 @@ q84ljs
 
 From the [Internet Encyclopedia of Philosophy](http://www.iep.utm.edu/prop-log):
 
->**Definition:** A well-formed formula (hereafter abbrevated as wff) of PL is defined >recursively as follows:
+>**Definition:** A well-formed formula (hereafter abbrevated as wff) of PL is defined recursively as follows:
 >
 > 1. Any statement letter is a well-formed formula.
 > 2. If α is a well-formed formula, then so is '¬α'.
