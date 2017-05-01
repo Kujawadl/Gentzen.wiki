@@ -26,7 +26,7 @@ Operator    | Character
 :-----------|---------:
 NOT         |       `!`
 AND         |      `&&`
-OR          |      `||`
+OR          |    `\|\|`
 IMPLIES     |      `->`
 
 The table is sorted by operator precedence, though parentheses trump all other operators. Thus, `!A && B` translates to "Not A and B", while `!(A && B)` reads "Not A and not B".
