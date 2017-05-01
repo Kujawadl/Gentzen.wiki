@@ -12,7 +12,7 @@ Gentzen is an automated propositional logic proof system, using Gerhard Gentzen'
 
 # Deduction Trees
 
-The main principle of the Gentzen algorithm is to construct a tree in which each node contains a single sequent, and all child nodes are manipulations of that sequent. Manipulations are formed using one of eight Inference Rules:
+The main principle of the Gentzen algorithm is to construct a tree in which each node contains a single sequent, and all child nodes are manipulations of that sequent. Manipulations are formed using one of eight Inference Rules. [This lecture](http://www.cs.cornell.edu/courses/cs4860/2009sp/lec-09.pdf) from Cornell University does a good job explaining the concept.
 
 ## Inference Rules
 
