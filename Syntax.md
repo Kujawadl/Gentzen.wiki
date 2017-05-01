@@ -3,31 +3,20 @@
 Gentzen's syntax is defined by the following context-free grammer:
 
 ```
-<dict>     ::= {<premise>\n}+
-<premise>  ::= <var>|<wff>
+<prop>     ::= <var>|<unary><var>|(<prop>)|<unary>(<prop>)|<prop><binary><prop>
 <var>      ::= <alpha>{<alnum>}*
-<comment>  ::= # {{<alnum>}+}*
-<wff>      ::= <var>|<unary>|<var>(<wff>)|(<wff>)<unary>|<wff><binary><wff>
-<operator> ::= <binary>|<unary>
-<binary>   ::= <and>|<or>|<imp>|<eq>
+<binary>   ::= <and>|<or>|<imp>
 <unary>    ::= <not>
 <not>      ::= !
 <and>      ::= &&
 <or>       ::= ||
 <imp>      ::= ->
-<eq>       ::= ==
 <alnum>    ::= <alpha>|<digit>
 <digit>    ::= 0|1|2|3|4|5|6|7|8|9
 <alpha>    ::= <upper>|<lower>
 <upper>    ::= A|B|C|D|E|F|G|H|I|J|K|L|M|N|O|P|Q|R|S|T|U|V|W|X|Y|Z
 <lower>    ::= a|b|c|d|e|f|g|h|i|j|k|l|m|n|o|p|q|r|s|t|u|v|w|x|y|z
 ```
-
-A dictionary is a file containing a set of premises.
-
-Whitespace is ignored, except for newlines, with are used to delineate premises.
-
-Comments begin with `#` and continue to the end of the line. There are no multi-line comments.
 
 # Operators
 
@@ -39,9 +28,8 @@ NOT         |       `!`
 AND         |      `&&`
 OR          |      `||`
 IMPLIES     |      `->`
-EQUIVALENCE |      `==`
 
-The table is sorted by operator precedence, though parentheses have trump all operators. Thus, `!A && B` translates to "Not A and B", while `!(A && B)` reads "Not A and not B".
+The table is sorted by operator precedence, though parentheses trump all other operators. Thus, `!A && B` translates to "Not A and B", while `!(A && B)` reads "Not A and not B".
 
 # Variables
 
@@ -57,7 +45,7 @@ apple5
 q84ljs
 ```
 
-# Well-Formed Formulae
+# Well-Formed Formulae (Propositions)
 
 From the [Internet Encyclopedia of Philosophy](http://www.iep.utm.edu/prop-log):
 
