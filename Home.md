@@ -20,15 +20,15 @@ Rule                | Sequent               | Manipulation
 :--                 |:--                    |:--
 Left And            | { [A && B]; [] }      | { [A, B]; [] }
 Right Or            | { []; [A \|\| B] }    | { []; [A, B] }
-Right Implication   | { []; [A -> B] }      | { [A]; [B] }
+Right Implication   | { []; [A \-> B] }     | { [A]; [B] }
 Left Not            | { [!A]; [B] }         | { []; [A, B] }
 Right Not           | { [A]; [!B] }         | { [A, B]; [] }
-Left Implication    | { [A -> B]; [] }      | { []; [A] }
--                   | -                     | { [B]; [] }
+Left Implication    | { [A \-> B]; [] }     | { []; [A] }
+\-                  | \-                    | { [B]; [] }
 Left Or             | { [A \|\| B]; [] }    | { [A]; [] }
--                   | -                     | { [B]; [] }
+\-                  | \-                    | { [B]; [] }
 Right And           | { []; [A && B] }      | { []; [A] }
--                   | -                     | { []; [B] }
+\-                  | \-                    | { []; [B] }
 
 Note that the last three rules result in two possibilities. These three rules are called **double-premise** rules.
 
